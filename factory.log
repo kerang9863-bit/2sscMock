@@ -23388,3 +23388,168 @@
 [09:48:55.088] [INFO]   Time elapsed: 0m 2s
 [09:48:55.088] [INFO] ======================================================================
 [09:48:55.088] [SUCCESS] All workflows completed successfully! 🎯
+[10:59:46.238] [INFO] 
+======================================================================
+[10:59:46.239] [INFO]   SSC MTS QUIZ FACTORY PRO v3.0
+[10:59:46.239] [INFO]   Professional Grade Quiz Generation System
+[10:59:46.239] [INFO] ======================================================================
+[10:59:46.239] [INFO] Loaded 6 API provider(s)
+[10:59:46.239] [INFO] Subjects configured: ['GK_CurrentAffairs', 'English', 'Math', 'Reasoning']
+[10:59:46.239] [INFO] Runtime limit: 110 minutes
+[10:59:46.239] [INFO] ======================================================================
+
+[10:59:46.239] [GK_CurrentAffairs] [INFO] 
+============================================================
+[10:59:46.239] [GK_CurrentAffairs] [INFO] 🚀 Starting generation for: GK_CurrentAffairs
+[10:59:46.239] [GK_CurrentAffairs] [INFO] ============================================================
+[10:59:46.239] [GK_CurrentAffairs] [INFO] Using provider: Groq-1 | Subject: GK_CurrentAffairs
+[10:59:46.436] [GK_CurrentAffairs] [ERROR] HTTP 404 from Groq-1: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:46.437] [GK_CurrentAffairs] [WARNING] Retry attempt 1/6
+[10:59:46.437] [GK_CurrentAffairs] [INFO] Using provider: Groq-2 | Subject: GK_CurrentAffairs
+[10:59:46.555] [GK_CurrentAffairs] [ERROR] HTTP 404 from Groq-2: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:46.556] [GK_CurrentAffairs] [WARNING] Retry attempt 2/6
+[10:59:46.556] [GK_CurrentAffairs] [INFO] Using provider: Groq-3 | Subject: GK_CurrentAffairs
+[10:59:46.659] [GK_CurrentAffairs] [ERROR] HTTP 404 from Groq-3: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:46.660] [GK_CurrentAffairs] [WARNING] Retry attempt 3/6
+[10:59:46.660] [GK_CurrentAffairs] [INFO] Using provider: Gemini-1 | Subject: GK_CurrentAffairs
+[10:59:46.775] [GK_CurrentAffairs] [ERROR] HTTP 404 from Gemini-1: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:46.776] [GK_CurrentAffairs] [WARNING] Retry attempt 4/6
+[10:59:46.776] [GK_CurrentAffairs] [INFO] Using provider: Gemini-2 | Subject: GK_CurrentAffairs
+[10:59:46.864] [GK_CurrentAffairs] [ERROR] HTTP 404 from Gemini-2: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:46.864] [GK_CurrentAffairs] [WARNING] Retry attempt 5/6
+[10:59:46.864] [GK_CurrentAffairs] [INFO] Using provider: Gemini-3 | Subject: GK_CurrentAffairs
+[10:59:46.966] [GK_CurrentAffairs] [ERROR] HTTP 404 from Gemini-3: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:46.967] [GK_CurrentAffairs] [WARNING] Retry attempt 6/6
+[10:59:46.967] [GK_CurrentAffairs] [ERROR] Failed to generate quiz data after 6 attempts
+[10:59:46.967] [English] [INFO] 
+============================================================
+[10:59:46.967] [English] [INFO] 🚀 Starting generation for: English
+[10:59:46.967] [English] [INFO] ============================================================
+[10:59:46.967] [English] [INFO] Using provider: Groq-1 | Subject: English
+[10:59:47.079] [English] [ERROR] HTTP 404 from Groq-1: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.080] [English] [WARNING] Retry attempt 1/6
+[10:59:47.080] [English] [INFO] Using provider: Groq-2 | Subject: English
+[10:59:47.189] [English] [ERROR] HTTP 404 from Groq-2: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.190] [English] [WARNING] Retry attempt 2/6
+[10:59:47.190] [English] [INFO] Using provider: Groq-3 | Subject: English
+[10:59:47.297] [English] [ERROR] HTTP 404 from Groq-3: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.298] [English] [WARNING] Retry attempt 3/6
+[10:59:47.298] [English] [INFO] Using provider: Gemini-1 | Subject: English
+[10:59:47.384] [English] [ERROR] HTTP 404 from Gemini-1: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:47.385] [English] [WARNING] Retry attempt 4/6
+[10:59:47.385] [English] [INFO] Using provider: Gemini-2 | Subject: English
+[10:59:47.480] [English] [ERROR] HTTP 404 from Gemini-2: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:47.480] [English] [WARNING] Retry attempt 5/6
+[10:59:47.480] [English] [INFO] Using provider: Gemini-3 | Subject: English
+[10:59:47.582] [English] [ERROR] HTTP 404 from Gemini-3: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:47.583] [English] [WARNING] Retry attempt 6/6
+[10:59:47.583] [English] [ERROR] Failed to generate quiz data after 6 attempts
+[10:59:47.583] [Math] [INFO] 
+============================================================
+[10:59:47.583] [Math] [INFO] 🚀 Starting generation for: Math
+[10:59:47.583] [Math] [INFO] ============================================================
+[10:59:47.583] [Math] [INFO] Using provider: Groq-1 | Subject: Math
+[10:59:47.687] [Math] [ERROR] HTTP 404 from Groq-1: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.687] [ERROR] Provider Groq-1 marked unhealthy after 3 consecutive failures
+[10:59:47.687] [Math] [WARNING] Retry attempt 1/6
+[10:59:47.688] [Math] [INFO] Using provider: Groq-2 | Subject: Math
+[10:59:47.786] [Math] [ERROR] HTTP 404 from Groq-2: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.786] [ERROR] Provider Groq-2 marked unhealthy after 3 consecutive failures
+[10:59:47.787] [Math] [WARNING] Retry attempt 2/6
+[10:59:47.787] [Math] [INFO] Using provider: Groq-3 | Subject: Math
+[10:59:47.902] [Math] [ERROR] HTTP 404 from Groq-3: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:47.902] [ERROR] Provider Groq-3 marked unhealthy after 3 consecutive failures
+[10:59:47.903] [Math] [WARNING] Retry attempt 3/6
+[10:59:47.903] [Math] [INFO] Using provider: Gemini-1 | Subject: Math
+[10:59:47.979] [Math] [ERROR] HTTP 404 from Gemini-1: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:47.979] [ERROR] Provider Gemini-1 marked unhealthy after 3 consecutive failures
+[10:59:47.980] [Math] [WARNING] Retry attempt 4/6
+[10:59:47.980] [Math] [INFO] Using provider: Gemini-2 | Subject: Math
+[10:59:48.073] [Math] [ERROR] HTTP 404 from Gemini-2: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:48.073] [ERROR] Provider Gemini-2 marked unhealthy after 3 consecutive failures
+[10:59:48.074] [Math] [WARNING] Retry attempt 5/6
+[10:59:48.074] [Math] [INFO] Using provider: Gemini-3 | Subject: Math
+[10:59:48.163] [Math] [ERROR] HTTP 404 from Gemini-3: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:48.163] [ERROR] Provider Gemini-3 marked unhealthy after 3 consecutive failures
+[10:59:48.163] [Math] [WARNING] Retry attempt 6/6
+[10:59:48.163] [Math] [ERROR] Failed to generate quiz data after 6 attempts
+[10:59:48.164] [Reasoning] [INFO] 
+============================================================
+[10:59:48.164] [Reasoning] [INFO] 🚀 Starting generation for: Reasoning
+[10:59:48.164] [Reasoning] [INFO] ============================================================
+[10:59:48.164] [WARNING] All providers marked unhealthy. Resetting health status.
+[10:59:48.164] [Reasoning] [INFO] Using provider: Groq-1 | Subject: Reasoning
+[10:59:48.272] [Reasoning] [ERROR] HTTP 404 from Groq-1: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:48.273] [Reasoning] [WARNING] Retry attempt 1/6
+[10:59:48.273] [Reasoning] [INFO] Using provider: Groq-1 | Subject: Reasoning
+[10:59:48.367] [Reasoning] [ERROR] HTTP 404 from Groq-1: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:48.368] [Reasoning] [WARNING] Retry attempt 2/6
+[10:59:48.368] [Reasoning] [INFO] Using provider: Groq-2 | Subject: Reasoning
+[10:59:48.483] [Reasoning] [ERROR] HTTP 404 from Groq-2: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:48.484] [Reasoning] [WARNING] Retry attempt 3/6
+[10:59:48.484] [Reasoning] [INFO] Using provider: Groq-3 | Subject: Reasoning
+[10:59:48.602] [Reasoning] [ERROR] HTTP 404 from Groq-3: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+[10:59:48.602] [Reasoning] [WARNING] Retry attempt 4/6
+[10:59:48.603] [Reasoning] [INFO] Using provider: Gemini-1 | Subject: Reasoning
+[10:59:48.682] [Reasoning] [ERROR] HTTP 404 from Gemini-1: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:48.683] [Reasoning] [WARNING] Retry attempt 5/6
+[10:59:48.683] [Reasoning] [INFO] Using provider: Gemini-2 | Subject: Reasoning
+[10:59:48.753] [Reasoning] [ERROR] HTTP 404 from Gemini-2: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen
+[10:59:48.754] [Reasoning] [WARNING] Retry attempt 6/6
+[10:59:48.754] [Reasoning] [ERROR] Failed to generate quiz data after 6 attempts
+[10:59:48.754] [INFO] 
+======================================================================
+[10:59:48.755] [INFO]   SESSION SUMMARY
+[10:59:48.755] [INFO] ======================================================================
+[10:59:48.755] [INFO]   Subjects processed: 0
+[10:59:48.755] [INFO]   Questions generated: 0
+[10:59:48.755] [INFO]   Files sent: 0
+[10:59:48.755] [INFO]   Time elapsed: 0m 3s
+[10:59:48.755] [INFO] ======================================================================
+[10:59:48.755] [SUCCESS] All workflows completed successfully! 🎯
